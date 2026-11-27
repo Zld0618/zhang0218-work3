@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>影像与文学讨论夜 · Film & Literature Talk</title>
+<style>
+    /* 页面完美居中 */
+    body {
+        display: flex;
+        justify-content: center;
+        font-family: "Microsoft YaHei", Arial, sans-serif;
+        background-color: #f4eee6;
+    }
+
+    /* 题目要求的 .page 样式，仅修改背景色 */
+    .page {
+        display: inline-block;
+        background-color: #FFECD6; /* 晨光杏色，末位8专属 */
+        box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+        text-align: left;
+        max-width: 720px;
+    }
+
+    /* ③ 并集选择器 */
+    h1, h2, h3, h4, h5, h6 {
+        font-family: "Georgia", "Songti SC", serif;
+        color: #5a3e2b;
+    }
+
+    /* ② 链接伪类 */
+    a:link    { color: #8a4b08; text-decoration: none; }
+    a:visited { color: #6b4f3a; }
+    a:hover   { color: #d2691e; text-decoration: underline; }
+    a:active  { color: #b22222; }
+
+    /* ④ ID 选择器 p#intro 强调 */
+    p#intro {
+        font-size: 1.25em;
+        font-weight: bold;
+        color: #c0392b;
+        background-color: #fff3e0;
+        padding: 8px 12px;
+        border-left: 5px solid #d2691e;
+    }
+
+    /* ⑤ 带类名的链接 */
+    a.red  { color: #c0392b; font-weight: bold; }
+    a.blue { color: #1f5fa8; font-weight: bold; }
+
+    /* ① 后代选择器：div 里 table 里的超链接 */
+    div table a {
+        color: #7a3e00;
+        text-decoration: underline dotted;
+        font-style: italic;
+    }
+
+    /* ⑥ 伪元素 */
+    p::first-letter {
+        font-size: 1.8em;
+        font-weight: bold;
+        color: #d2691e;
+    }
+    /* 将 first-line 限制在公告区，避免破坏链接区排版 */
+    .notice::first-line {
+        color: #b04832;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+    }
+
+    /* 区域排版 */
+    div.section { padding: 16px 24px; }
+
+    /* 表格样式 */
+    table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+    th, td { border: 1px solid #c9a882; padding: 10px 8px; text-align: center; }
+    th { background-color: #f6d7a7; }
+
+    /* ⑤ 底部公告区 */
+    div.notice {
+        background-color: #fff3e0;
+        border-top: 2px dashed #d2691e;
+        padding: 12px 24px;
+        font-size: 0.95em;
+        color: #6b4f3a;
+    }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+    <!-- ① 顶部标题区 -->
+    <div class="section">
+        <h1>影像与文学讨论夜 · Film & Literature Talk</h1>
+    </div>
+
+    <!-- ② 活动介绍区 -->
+    <div class="section">
+        <h2 id="intro">当银幕遇见书页</h2>
+        <p>
+            我们邀请你在一个温柔的夜晚，带上你最爱的一部电影或一本书，和同好们围坐分享。
+            本期讨论以“改编”为主线：文字如何变成画面，画面又如何反过来丰富文字。
+        </p>
+        <p>
+            现场将放映《千与千寻》的片段，并对照原著绘本讨论“名字与记忆”的主题；
+            同时也会聊到 The Little Prince 中玫瑰与狐狸的象征，看看电影镜头如何保留童话的呼吸感。
+        </p>
+        <p id="intro">重要提示：请提前 10 分钟到场签到，并准备一段 1 分钟的分享发言。</p>
+    </div>
+
+    <!-- ③ 活动报名信息表格区 -->
+    <div class="section">
+        <h3>报名信息一览</h3>
+        <table>
+            <tr>
+                <th>姓名</th>
+                <th>联系方式</th>
+                <th>作品类型</th>
+                <th>讨论主题</th>
+            </tr>
+            <tr>
+                <td>林知夏</td>
+                <td><a href="mailto:lin@example.com">lin@example.com</a></td>
+                <td>小说改编</td>
+                <td>《千与千寻》与名字的记忆</td>
+            </tr>
+            <tr>
+                <td>陈一鸣</td>
+                <td><a href="mailto:chen@example.com">chen@example.com</a></td>
+                <td>童话</td>
+                <td>The Little Prince 中的玫瑰与狐狸</td>
+            </tr>
+            <tr>
+                <td>苏晚</td>
+                <td><a href="mailto:su@example.com">su@example.com</a></td>
+                <td>现实主义</td>
+                <td>文字留白与镜头留白</td>
+            </tr>
+            <tr>
+                <td>周行</td>
+                <td><a href="mailto:zhou@example.com">zhou@example.com</a></td>
+                <td>悬疑</td>
+                <td>改编中的伏笔与剪辑节奏</td>
+            </tr>
+            <tr>
+                <td>许棠</td>
+                <td><a href="mailto:xu@example.com">xu@example.com</a></td>
+                <td>散文</td>
+                <td>散文电影里的时间感</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ④ 页面链接区 -->
+    <div class="section">
+        <div>
+            <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期活动照片</a>
+            <br>
+            <a class="blue" href="https://zld0618.github.io/zhang-0218-work2/work2.html">在线咨询活动详情</a>
+        </div>
+    </div>
+
+    <!-- ⑤ 底部公告区 -->
+    <div class="notice">
+        公告一：活动时间定于本周六 19:00，地点为图书馆三层影音室。<br>
+        公告二：请自带水杯，现场提供简单茶点，谢绝外带食物。<br>
+        公告三：如需请假请在活动前一天于群内留言，以便调整座位安排。
+    </div>
+
+</div>
+
+</body>
+</html>
